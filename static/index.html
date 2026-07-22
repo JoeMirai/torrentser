@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <title>Neon Harbor — Open Torrent Discovery</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">N</span><span>NEON HARBOR<small>OPEN MEDIA INDEX</small></span></a>
+    <div class="status"><i></i> INDEX ONLINE</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span>01</span> SEARCH THE OPEN NETWORK</div>
+      <h1>Find media.<br><em>Keep it open.</em></h1>
+      <p>Discover public-domain and creator-authorized films distributed through BitTorrent.</p>
+      <form id="search-form" class="search-box">
+        <label class="query-field"><span>⌕</span><input id="query" name="q" placeholder="Film or series title" autocomplete="off" required></label>
+        <label class="year-field"><span>YEAR</span><input id="year" name="year" inputmode="numeric" maxlength="4" placeholder="ANY"></label>
+        <button type="submit"><span>SCAN INDEX</span><b>→</b></button>
+      </form>
+      <div class="scope-note"><span>LEGAL SOURCES ONLY</span> Public domain · Open licenses · Authorized distribution</div>
+    </section>
+
+    <section id="results-section" class="results-section" hidden>
+      <div class="section-head"><div><div class="eyebrow"><span>02</span> SIGNAL RESULTS</div><h2 id="result-title">Matches</h2></div><div id="result-count" class="result-count"></div></div>
+      <div id="results" class="results"></div>
+    </section>
+
+    <section id="empty" class="empty">
+      <div class="radar"><div></div><span>⌁</span></div>
+      <h2>Ready to scan</h2>
+      <p>Search the open-media index to surface verified torrent files and magnet links.</p>
+    </section>
+  </main>
+
+  <footer><span>NEON HARBOR / v1.0</span><span>Data from the Internet Archive · Verify usage rights before downloading</span></footer>
+  <div id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
