@@ -12,6 +12,12 @@ python3 server.py
 
 Open <http://localhost:8787>.
 
+Or launch/restart it and open your browser automatically:
+
+```bash
+./run.sh
+```
+
 ## Scope
 
 The app intentionally does not scrape piracy indexes. Results are restricted to public-domain/open-media collections. Availability is represented by Archive download counts; many Archive trackers do not expose reliable live seeder/leecher scrape statistics, so unknown peer counts are shown honestly as `—`.
